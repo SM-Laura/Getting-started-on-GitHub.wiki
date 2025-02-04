@@ -1,9 +1,11 @@
+Welcome to the Getting-started-on-GitHub wiki!
+
 # Basic Markdown information
 Each keyboard may position them differently depending on its original language specifications but shortcuts do exist and they involve keeping the ALT key pressed while inputting the correct ASCII code.
 
 ## How to add Headings
 
-The symbol # allows to create headings in the Markdown language.
+The symbol #, with shortcut ALT 35, allows to create headings in the Markdown language. Add # before the Title and you will get the first heading with the biggest size. Add more # before the title if you want to reduce the size of the heading to differentiate it.
 
 ## How to insert tables
 
@@ -22,12 +24,15 @@ Example:
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
-## How to Upload a file
-To add a file, go to the <> Code tab. If you have never added a file to a Github repository, the Add file button will not be visible so we will need to do the first one manually.
+## How to Upload an image
+To add an image, the corresponding file must first be added to the repository via the <> Code tab. If you have never added a file to a Github repository, the Add file button will not be visible so you will need to search more for the corresponding link. The Upload window is the same either way.
+Once uploaded, click on Commit changes and the file will become available in the Code tab. Copy its link address and go back to the wiki page.
+Click on the Insert image icon, paste the image URL and confirm.
+The process is similar if you want to upload any other type of file, Just click on the Insert image icon on the wiki page instead of the Image.
+
+![](https://github.com/SM-Laura/Getting-started-on-GitHub/blob/main/ASCII%20alt%20code%20shortcuts.jpg)
 
 
-
-Welcome to the Getting-started-on-GitHub wiki!
 
 
 
