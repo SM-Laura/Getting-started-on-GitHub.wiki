@@ -5,7 +5,7 @@ Each keyboard may position them differently depending on its original language s
 
 The symbol # allows to create headings in the Markdown language.
 
-### How to insert tables
+## How to insert tables
 
 The main symbols required for tables are "│" with shortcut ALT 179 and "-" with shortcut ALT 45.
 
@@ -22,7 +22,9 @@ Example:
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
-#### Heading 4
+## How to Upload a file
+To add a file, go to the <> Code tab. If you have never added a file to a Github repository, the Add file button will not be visible so we will need to do the first one manually.
+
 
 
 Welcome to the Getting-started-on-GitHub wiki!
