@@ -35,7 +35,7 @@ The process is similar if you want to upload any other type of file, Just click 
 
 
 
-[Example of file upload](https://github.com/SM-Laura/Getting-started-on-GitHub/blob/main/TechnicalWriting-Notes.drawio)
+[Example of file upload](https://github.com/SM-Laura/Getting-started-on-GitHub/blob/main/TechnicalWriting-Notes.drawio.html)
 
 
 
@@ -44,7 +44,6 @@ The process is similar if you want to upload any other type of file, Just click 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 ## How to add a website link
-
 ## How to add a table of contents
 We can make tables with links to the actual headings in the page
 1. [Basic Markdown information](#Basic-Markdown-information)
