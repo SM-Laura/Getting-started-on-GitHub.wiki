@@ -66,3 +66,7 @@ We can make tables with links to the actual headings in the page
 1. 
 1. 
 1.
+
+## How to add a quote
+
+> text for a quote 
