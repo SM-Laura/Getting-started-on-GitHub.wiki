@@ -43,8 +43,12 @@ The process is similar if you want to upload any other type of file, Just click 
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
-## How to add a website link
-
+## How to add a link to a Youtube video 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 ## How to add a table of contents
 
