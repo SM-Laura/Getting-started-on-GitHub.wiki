@@ -42,6 +42,13 @@ The process is similar if you want to upload any other type of file, Just click 
 ## How to add an email address
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
-* 1. 1. 1. 
+
+
+## How to make a list
+
+
+Example
+* 
 1. 
 1. 
+1.
