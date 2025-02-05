@@ -18,7 +18,7 @@ The main symbols required for tables are "│" with shortcut ALT 179 and "-" wit
 
 Example:
 
-| **Information type** | **Description** |
+| Information type | Description |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
