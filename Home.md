@@ -34,6 +34,8 @@ The process is similar if you want to upload any other type of file, Just click 
 ![](https://github.com/SM-Laura/Getting-started-on-GitHub/blob/main/ASCII%20alt%20code%20shortcuts.jpg)
 
 
+Example of file upload
+
 
 
 
