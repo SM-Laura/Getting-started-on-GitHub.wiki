@@ -41,7 +41,7 @@ The process is similar if you want to upload any other type of file, Just click 
 
 ## How to add an email address
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com?subject=[GitHub]%20Source%20Jan%20Stanchev)
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 
 
