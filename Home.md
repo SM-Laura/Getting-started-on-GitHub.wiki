@@ -12,7 +12,8 @@ The symbol #, with shortcut ALT 35, allows to create headings in the Markdown la
 The main symbols required for tables are "│" with shortcut ALT 179 and "-" with shortcut ALT 45.
 
 | col1 | col2| col3 | col4 |
---- | --- | --- | --- |
+--- | --- | --- | --- 
+| col1 text | col2 text | col3 text | col4 text |
 | col1 text | col2 text | col3 text | col4 text |
 
 Example:
