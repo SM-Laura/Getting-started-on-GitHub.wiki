@@ -31,7 +31,7 @@ Once uploaded, click on Commit changes and the file will become available in the
 Click on the Insert image icon, paste the image URL and confirm.
 The process is similar if you want to upload any other type of file, Just click on the Insert image icon on the wiki page instead of the Image.
 
-![](https://github.com/SM-Laura/Getting-started-on-GitHub/blob/main/ASCII%20alt%20code%20shortcuts.jpg)
+![ascii codes](https://github.com/SM-Laura/Getting-started-on-GitHub/blob/main/ASCII%20alt%20code%20shortcuts.jpg)
 
 
 
