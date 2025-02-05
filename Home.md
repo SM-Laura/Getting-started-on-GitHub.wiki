@@ -41,7 +41,7 @@ The process is similar if you want to upload any other type of file, Just click 
 
 ## How to add an email address
 
-(mailto:jordan.stanchev@jpdocu.com)
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com? subject=Your%20Subject&body=Body%20text)
 
 
 ## How to make a list
