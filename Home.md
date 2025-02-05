@@ -45,7 +45,7 @@ The process is similar if you want to upload any other type of file, Just click 
 
 ## How to add a link to a Youtube video 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk?si=GEDAUFrerLxga9tW">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
