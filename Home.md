@@ -49,7 +49,9 @@ The process is similar if you want to upload any other type of file, Just click 
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
-vZuBX0Cmk
+
+
+[![Watch the video](https://img.youtube.com/vi/Z-vZuBX0Cmk/default.jpg)](https://youtu.be/Z-vZuBX0Cmk)
 
 ## How to add a table of contents
 
