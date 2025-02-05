@@ -44,10 +44,14 @@ The process is similar if you want to upload any other type of file, Just click 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 ## How to add a website link
+
+
 ## How to add a table of contents
+
 We can make tables with links to the actual headings in the page
 1. [Basic Markdown information](#Basic-Markdown-information)
-2. [How to insert tables](#How-to-insert-tables)
+2. [How to add headings](#How-to-add-headings)
+3. [How to insert tables](#How-to-insert-tables)
 
 
 ## How to make a list
