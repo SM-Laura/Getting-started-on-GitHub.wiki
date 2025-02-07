@@ -10,14 +10,20 @@ Here you can find a set of example pages. You can use them as guidance on how to
 
 # Concept
 **Summary**
+
 **Detailed overview**
+
 **Example**
 
 # Task
 **Summary**
+
 **Prerequisites**
+
 **Steps**
+
 **Result**
+
 **Example**
 
 # Reference
