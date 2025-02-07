@@ -8,24 +8,24 @@ Here you can find a set of example pages. You can use them as guidance on how to
 1. Develop the UA asset.
 1. Publish the UA asset.
 
-# Concept
-**Summary**
+## Concept
+### Summary
 
-**Detailed overview**
+### Detailed overview
 
-**Example**
+### Example
 
-# Task
-**Summary**
+## Task
+### Summary
 
-**Prerequisites**
+### Prerequisites
 
-**Steps**
+### Steps
 
-**Result**
+### Result
 
-**Example**
+### Example
 
-# Reference
-**Summary**
+## Reference
+### Summary
 
