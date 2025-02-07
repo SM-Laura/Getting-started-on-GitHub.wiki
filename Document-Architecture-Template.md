@@ -9,6 +9,7 @@ Here you can find a set of example pages. You can use them as guidance on how to
 1. Publish the UA asset.
 
 ## Concept
+_Use it to provide conceptual information, answering the question "What is this?"_
 ### Summary
 
 ### Detailed overview
@@ -16,6 +17,7 @@ Here you can find a set of example pages. You can use them as guidance on how to
 ### Example
 
 ## Task
+_Use it to provide instructional information, answering the question "How to do this?"_
 ### Summary
 
 ### Prerequisites
