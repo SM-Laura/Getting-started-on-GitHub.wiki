@@ -47,3 +47,4 @@ Provide a brief summary of the reference information you plan to present. This s
 Choose an appropriate heading for your reference information, then list it. Often the **table format** fits nice for reference information.
 
 [Example from a fellow student](https://github.com/maryna-kuriatnyk/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Create-Organization-Chart)
+[Example2 from a fellow student](https://github.com/MartaGyurova/tech-docu/wiki/Getting-Started-With-Steam#How-to-purchase-a-game)
