@@ -45,3 +45,5 @@ _Use it to provide additional information, such as a table with reference values
 Provide a brief summary of the reference information you plan to present. This should allow the users to understand what they will find on this section.
 
 Choose an appropriate heading for your reference information, then list it. Often the **table format** fits nice for reference information.
+
+[Example from a fellow student](https://github.com/maryna-kuriatnyk/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Create-Organization-Chart)
