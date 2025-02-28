@@ -5,7 +5,7 @@ Information type | Description
 -- | -- 
 Concept | Use it to provide conceptual information, answering the question "What is this?"
 Task | Use it to provide instructional information, answering the question "How to do this?"
-Reference | Use it to provide additional information, such as a table with reference values, or additional information
+Reference | Use it to provide additional information, such as a table with reference values.
 
 
 ## Concept
@@ -39,6 +39,8 @@ Provide information on the expected result, once the user performs the steps of 
 Show how to perform the steps to achieve the expected result.
 
 ## Reference
+_Use it to provide additional information, such as a table with reference values._
+
 ### Summary
 Provide a brief summary of the reference information you plan to present. This should allow the users to understand what they will find on this section.
 
