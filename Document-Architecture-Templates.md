@@ -16,6 +16,7 @@ _Use it to provide conceptual information, answering the question "What is this?
 
 ### Example
 
+
 ## Task
 _Use it to provide instructional information, answering the question "How to do this?"_
 ### Summary
